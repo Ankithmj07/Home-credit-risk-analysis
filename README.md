@@ -113,6 +113,3 @@ Streamlit normally opens the dashboard at `http://localhost:8501`.
 - Some navigation entries are reserved for future modules and may not contain an implementation yet.
 - Restarting the app after changing or replacing CSV files may require clearing Streamlit's data cache.
 
-## License
-
-This project is available for educational and portfolio use. The underlying Home Credit datasets remain subject to the Kaggle competition's terms and license.
